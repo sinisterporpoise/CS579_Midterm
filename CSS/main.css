@@ -1,13 +1,33 @@
 :root {
     --main-background: white;
+    --body-text: black;
 }
 
 html, body{
-    all:unset;
+    all: unset;
     height:100%;
 }
+
+.container {
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+
+
+}
+#padding {
+    background-color: blueviolet;
+    height: auto;
+    width: auto;
+}
+#GameZone {
+    align-content: center;
+    border-color: orange;
+    width: 800px;
+    height: 600px;
+}  /* Why are we not using Camel case */
 
 
 body{
     background-color: var(--main-background);
+    color: var(--body-text)
 }
